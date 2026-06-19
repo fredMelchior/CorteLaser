@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Corte a Laser</title>
+</head>
+<body>
+    <header>
+        <h1>Corte a Laser</h1>
+        <h3>Profª Gladis Maria Tibola</h3>
+        <p>Bem-vindo ao nosso serviço de corte a laser!</p>
+    </header>
+    <div class="formulario">
+        <h2 style="font-size: 2em;">Faça seu pedido:</h2>
+        <form method="post">
+
+            <label for="nome">Seu nome e sua turma:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="material">Material:</label><br>
+            <input type="text" id="material" name="material" required><br><br>
+
+            <label for="quantidade">Quantidade:</label><br>
+            <input type="number" id="quantidade" name="quantidade" required><br><br>
+
+            <label for="imagem">Imagem:</label><br>
+            <input class="imagem" type="file" id="imagem" name="imagem" ><br><br>
+
+            <label for="detalhes">Detalhes:</label><br>
+            <textarea id="detalhes" name="detalhes" class="detalhes" required></textarea><br><br>
+            
+            <input class="botao" type="submit" value="Enviar Pedido">
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
